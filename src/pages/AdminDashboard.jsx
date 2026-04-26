@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import axios from 'axios'
+import axios from '../api/axios'
 
 const STATUS_STYLE = {
   pending:      'bg-yellow-50 text-yellow-700 border-yellow-200',

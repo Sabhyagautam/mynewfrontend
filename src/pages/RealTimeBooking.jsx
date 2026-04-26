@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
-import axios from 'axios'
+import axios from '../api/axios'
 import { io } from 'socket.io-client'
 import Navbar from '../components/Navbar'
 import SimpleLocationInput from '../components/SimpleLocationInput'
