@@ -24,7 +24,7 @@ Frontend application for RapidCare ambulance service - connecting patients with 
 ## 📋 Prerequisites
 
 - Node.js 16+ and npm
-- Backend API running (https://mynewbackend.vercel.app)
+- Backend API running (https://rapidcare-backend-5rut.onrender.com)
 
 ## 🔧 Installation
 
@@ -37,7 +37,7 @@ npm install
 Create a `.env` file in the root directory:
 
 ```env
-VITE_SERVER_URL=https://mynewbackend.vercel.app
+VITE_SERVER_URL=https://rapidcare-backend-5rut.onrender.com
 VITE_GOOGLE_MAPS_API_KEY=your_google_maps_api_key
 ```
 
@@ -67,6 +67,8 @@ npm run build
 ## 🚀 Deployment
 
 Deployed on Vercel: [Live Demo](https://mynewfrontend.vercel.app)
+
+Backend on Render: [API](https://rapidcare-backend-5rut.onrender.com)
 
 ### Deploy Your Own
 

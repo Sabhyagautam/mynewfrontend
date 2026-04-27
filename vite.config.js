@@ -9,11 +9,11 @@ export default defineConfig(({ mode }) => {
       port: 5173,
       proxy: {
         '/api': {
-          target: env.VITE_SERVER_URL || 'https://mynewbackend.vercel.app',
+          target: env.VITE_SERVER_URL || 'https://rapidcare-backend-5rut.onrender.com',
           changeOrigin: true
         },
         '/socket.io': {
-          target: env.VITE_SERVER_URL || 'https://mynewbackend.vercel.app',
+          target: env.VITE_SERVER_URL || 'https://rapidcare-backend-5rut.onrender.com',
           changeOrigin: true,
           ws: true
         }
